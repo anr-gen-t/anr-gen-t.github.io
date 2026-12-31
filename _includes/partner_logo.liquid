@@ -1,0 +1,8 @@
+{%- comment -%} Logo of one entry of _data/partners.yml, linked to its website. Usage: include partner_logo.liquid partner=p {%- endcomment -%}
+<a class="partner-logo" href="{{ include.partner.url }}" title="{{ include.partner.name }}">
+  {%- if include.partner.logo -%}
+    <img src="{{ include.partner.logo | prepend: '/assets/img/logos/' | relative_url }}" alt="{{ include.partner.name }}">
+  {%- else -%}
+    <span>{{ include.partner.short }}</span>
+  {%- endif -%}
+</a>

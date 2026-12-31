@@ -1,0 +1,80 @@
+# Consortium partners. Used by the logo strip on the landing page and by the consortium page.
+#   logo:    file name in assets/img/logos/ (if missing, the short name is shown as text)
+#   members: `url` (personal page) is optional
+- name: École normale supérieure de Lyon
+  short: ENS de Lyon
+  url: https://www.ens-lyon.fr/en
+  logo: ens-lyon.png
+  role: >-
+    Coordinates the project and leads its management and dissemination (WP1). Leads the work on fidelity metrics and
+    benchmarks, and contributes to the anomaly detection use case.
+  members:
+    - name: Francesco Bronzino
+      url: https://fbronzino.com
+      position: Associate Professor (MCF HDR)
+      role: Project coordinator, leads WP1
+    - name: Loïc Desgeorges
+      position: Associate Professor (MCF)
+      role: Participates in WP3 and WP5
+
+- name: EURECOM
+  short: EURECOM
+  url: https://www.eurecom.fr/en
+  logo: eurecom.png
+  role: >-
+    Leads the foundations of trace generation (WP2), in particular the information-theoretic tools that characterize
+    dependencies across network features.
+  members:
+    - name: Giulio Franzese
+      position: Associate Professor (MCF)
+      role: Leads WP2
+    - name: Pietro Michiardi
+      position: Professor (PU)
+      role: Participates in WP2 and WP3
+
+- name: École Polytechnique
+  short: École Polytechnique
+  url: https://www.polytechnique.edu/en
+  logo: polytechnique.png
+  role: >-
+    Leads the analysis of generation quality (WP3), including coverage analysis and feedback loops for data collection,
+    and the anomaly detection use case.
+  members:
+    - name: Kevin Vermeulen
+      position: Researcher (CR)
+      role: Leads WP3
+    - name: Juan Antonio Cordero Fuertes
+      position: Associate Professor (MCF)
+      role: Participates in WP2 and WP3
+
+- name: Nokia Bell Labs France
+  short: Nokia Bell Labs
+  url: https://www.nokia.com/bell-labs/
+  logo: nokiabl.png
+  role: >-
+    Leads the integration with network digital twins (WP4) and the energy optimization use case in radio access networks.
+  members:
+    - name: Jérémie Leguay
+      position: Researcher
+      role: Leads WP4
+    - name: Marie Line Alberi-Morel
+      position: Researcher
+      role: Participates in WP2, WP3, and WP5
+
+- name: Orange
+  short: Orange
+  url: https://www.orange.com/en
+  logo: orange.png
+  role: >-
+    Leads the use cases (WP5), in particular network autoscaling in the mobile core, as well as the development of the
+    project's open-source software library.
+  members:
+    - name: Guillaume Fraysse
+      position: Researcher
+      role: Leads WP5
+    - name: David Delande
+      position: Researcher
+      role: Participates in WP2 and WP4
+    - name: Sara Kassan
+      position: Researcher
+      role: Participates in WP2

@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{%- comment -%} Landing page. Replaces the al-folio layout to use the page's own headline and capitalized section titles. {%- endcomment -%}
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.headline | default: site.title }}</h1>
+  </header>
+
+  <article>
+    <div class="clearfix">{{ content }}</div>
+
+    {% if page.announcements.enabled %}
+      <h2><a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a></h2>
+      {% include news.liquid limit=true %}
+    {% endif %}
+
+    {% if page.selected_papers %}
+      <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit">Selected publications</a></h2>
+      {% include selected_papers.liquid %}
+    {% endif %}
+
+    {% if page.social %}
+      <div class="social">
+        <div class="contact-note">{{ site.contact_note }}</div>
+      </div>
+    {% endif %}
+  </article>
+</div>
